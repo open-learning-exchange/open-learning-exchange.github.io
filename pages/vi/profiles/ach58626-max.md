@@ -7,8 +7,8 @@
 I am Azhar from Havelian, Pakistan. I am learning Web Development and I want to join OLE as a Virtual Intern.
 
 ## My Skills
-- HTML - Learning
-- CSS - Learning
+- HTML - Learned
+- CSS - Learned
 - JavaScript - Learned
 - React - Learned
 - GitHub
