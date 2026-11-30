@@ -40,7 +40,7 @@ _**Special Note**_:
 
 Before you create your branch, sync your repository with the following commands (as we walked you through in the previous step):
 
-Sync your fork following the process described in [Step 5 - Keeping Fork Updated](vi-git-repositories.md).   ```
+Sync your fork following the process described in [Step 5 - Keeping Fork Updated](vi-github-and-repositories.md).
 
 **ATTENTION**: From now on, for the rest of the First Steps, please use the command line to create branches and make commits instead of using GitHub’s web interface. This will give you valuable practice with common Git commands in your terminal, which is essential for working on real code that needs to be tested locally and can’t always be edited directly on GitHub.com.
 
