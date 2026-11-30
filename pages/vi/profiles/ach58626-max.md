@@ -1,4 +1,4 @@
-![Azhar - Web Developer](https://github.com/ach58626-max.png)
+image: image/ach58626-max.jpg
 # Azhar - Web Developer
 ### Havelian, Pakistan
 
