@@ -1,3 +1,4 @@
+![Azhar - Web Developer](https://github.com/ach58626.png)
 # Azhar - Web Developer
 ### Havelian, Pakistan
 
@@ -16,8 +17,8 @@ I am Azhar from Havelian, Pakistan. I am learning Web Development and I want to 
 ## Tech Stack
 | Skill | Level |
 | --- | --- |
-| HTML | Learning |
-| CSS | Learning |
+| HTML | Learned |
+| CSS | Learned |
 | JavaScript | Learned |
 | React | Learned |
 
