@@ -37,6 +37,5 @@ If you are on macOS or Windows, we recommend you get a package manager:
 ## Contribute to Translations on Crowdin
 - We use Crowdin to translate our user interface into multiple languages.
 - If you know [a language supported by Planet](https://crowdin.com/project/ole-planet), your translation assistance would be greatly appreciated. Create a Crowdin account and aim to translate at least 10% of the words in your chosen language. For an overview of the functionality and terminology, refer to the [Planet User Manual](#!./pages/techgenius/tg-planet-user-manual.md). Your contributions will help both the project and enhance your understanding of Planet. Be sure to let us know in the [#vi-software channel](https://discord.com/channels/1079980988421132369/1229437557843169280) on Discord if you're able to contribute to our translation efforts.
-  - Let us know in our Discord server's vi-software channel if you are working on this
 
 #### Return to [First Steps](vi-first-steps.md#Step_0_-_Introductory_Step)
