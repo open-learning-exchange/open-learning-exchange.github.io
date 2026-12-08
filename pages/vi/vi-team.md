@@ -14,6 +14,7 @@
 |[JackTheSparow](profiles/JackTheSparow.md)|2025-12-02|
 |[RyanS4](profiles/RyanS4.md)|2026-06-23|
 |[ajoshi1028](profiles/ajoshi1028.md)|2026-06-24|
+|[AladdinPP](profiles/AladdinPP.md)|2026-12-08|
 
 ## Former Interns
 To view the list of former interns, go to [former members page](vi-former-members.md).
