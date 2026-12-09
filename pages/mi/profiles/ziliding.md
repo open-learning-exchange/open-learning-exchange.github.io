@@ -1,6 +1,6 @@
 # Zili Ding
 
-Hello! 👋 I'm **Zili**, a software developer based in New York City area. I recently finished my master's in Computer Science at *New York University*, and I'm excited to join OLE and contribute to myPlanet.
+Hello! 👋 I'm **Zili**, a software developer based in the New York City area. I recently finished my master's in Computer Science at *New York University*, and I'm excited to join OLE and contribute to myPlanet.
 
 ## Quick Facts
 
