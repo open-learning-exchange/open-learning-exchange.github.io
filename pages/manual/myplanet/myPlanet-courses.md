@@ -14,5 +14,4 @@
 
 ## Adding a course
 
-WIP
-<!-- please consider reference the course page in planet user manual https://open-learning-exchange.github.io/#!./pages/manual/planet/course.md  -->
+Courses can only be created in Planet, not in the myPlanet app. To learn how, see [Adding Course](#!pages/manual/planet/course.md#Adding_Course) in the Planet manual.
