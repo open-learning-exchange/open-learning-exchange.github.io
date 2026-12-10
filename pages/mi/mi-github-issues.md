@@ -121,6 +121,8 @@ Before committing your local changes, you may want to preview how they are rende
 - macOS/Linux: `python3 -m http.server 8080`
 - Windows: `py -m http.server 8080`
 
+Then open `http://localhost:8080` in your browser.
+
 Note: Ensure Python 3 is installed before running this command. Download it from [python.org](https://www.python.org/downloads/).
 
 ## 6. Create a Commit and Push the Changes
