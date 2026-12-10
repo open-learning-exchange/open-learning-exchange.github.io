@@ -68,7 +68,7 @@ After forking the repository, you'll be redirected to your personal copy of the 
 2. In the repository name field, change it to `<YourUserName>.github.io`.
 3. Click **Rename** to confirm the change.
 
-**Note:** If you already have a GitHub Pages site at https://&lt;YourUserName&gt;.github.io in use, refer to [this FAQ question](#!pages/mi/mi-faq.md#Q17:_What_do_I_do_if_I_already_have_a_github.io_with_my_username?) for guidance.
+**Note:** If you already have a GitHub Pages site at https://&lt;YourUserName&gt;.github.io in use, refer to [this FAQ question](#!pages/mi/mi-faq.md#Q3:_What_do_I_do_if_I_already_have_a_github.io_with_my_username?) for guidance.
 
 ![Renaming Repository](image/mi-rename-repository.png)
 
